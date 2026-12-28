@@ -16,24 +16,6 @@ Manage your business in one place — stock, sales, customers, expenses, and rep
 - **Expenses & Reports** — track spending and review business performance
 - **Activity Log** — follow changes made across your workspace
 
-## Repositories
-
-| Surface | Repository | Description |
-| --- | --- | --- |
-| Mobile (Android) | [`everybuy-android`](https://github.com/<org-name>/everybuy-android) | Android client built with Kotlin, Jetpack Compose, and Material 3 Expressive |
-| Web | [`everybuy-web`](https://github.com/<org-name>/everybuy-web) | Web app for managing your business from the browser |
-| Backend (API) | [`everybuy-api`](https://github.com/<org-name>/everybuy-api) | REST API powering authentication, data, and app updates |
-
-<!-- Optional: uncomment if you use a separate public repo for APK downloads
-| Releases | [`releases`](https://github.com/<org-name>/releases) | Public APK releases and changelogs for Android updates |
--->
-
-## Tech Stack
-
-- **Mobile:** Kotlin, Jetpack Compose, Material 3 Expressive
-- **Web:** Reactjs, TailwindCSS
-- **Backend:** NestJS, Bun, PostgreSQL
-
 ## Links
 
 - **Website:** https://everybuy.loixrang.com

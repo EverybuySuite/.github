@@ -17,7 +17,7 @@ Manage your business in one place — stock, sales, customers, expenses, and rep
 ## Links
 
 - **Website:** https://everybuy.loixrang.com
-- **Support:** <support@loixrang.com>
+- **Support:** <akpabio@loixrang.com>
 - **Android Releases:** https://github.com/EverybuySuite/EverybuyMobile/releases
 
 ## Issues & Contact

@@ -3,7 +3,7 @@
 Manage your business in one place — stock, sales, customers, expenses, and reports across mobile and web.
 
 <p align="center">
-  <img src="assets/logo.png" alt="Everybuy logo" width="120" />
+  <img src="./logo.jpg" alt="Everybuy logo" width="120" />
 </p>
 
 ## Features

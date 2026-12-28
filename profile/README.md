@@ -2,11 +2,9 @@
 
 Manage your business in one place — stock, sales, customers, expenses, and reports across mobile and web.
 
-<!-- Optional: add your logo once uploaded or committed to this repo
 <p align="center">
-  <img src="path-to-logo.png" alt="Everybuy logo" width="120" />
+  <img src="assets/logo.png" alt="Everybuy logo" width="120" />
 </p>
--->
 
 ## Features
 
@@ -20,7 +18,7 @@ Manage your business in one place — stock, sales, customers, expenses, and rep
 
 - **Website:** https://everybuy.loixrang.com
 - **Support:** <support@loixrang.com>
-- **Android Releases:** https://github.com/EverybuySuite/everybuy-android/releases
+- **Android Releases:** https://github.com/EverybuySuite/EverybuyMobile/releases
 
 ## Issues & Contact
 
